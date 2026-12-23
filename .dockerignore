@@ -1,0 +1,5 @@
+.git
+.gitignore
+.wrangler
+.dev.vars
+node_modules

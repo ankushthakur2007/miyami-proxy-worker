@@ -1,0 +1,6 @@
+name = "miyami-proxy"
+main = "src/index.js"
+compatibility_date = "2026-09-01"
+
+[vars]
+MIYAMI_ORIGINS = "https://miyami-movies.k41946688.workers.dev,https://miyamimovies.vercel.app,http://localhost:3000,http://localhost:3001"
