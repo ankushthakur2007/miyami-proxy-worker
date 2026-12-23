@@ -1,6 +1,17 @@
 name = "miyami-proxy"
 main = "src/index.js"
 compatibility_date = "2026-09-01"
+# The workers.dev endpoint works today. Same-origin Worker Routes on
+# movies.chetanbuilds.tech require the chetanbuilds.tech zone to live in this
+# Cloudflare account; once it does, uncomment the routes below.
+workers_dev = true
+
+# routes = [
+#   { pattern = "movies.chetanbuilds.tech/proxy*", zone_name = "chetanbuilds.tech" },
+#   { pattern = "movies.chetanbuilds.tech/resolve*", zone_name = "chetanbuilds.tech" },
+#   { pattern = "www.movies.chetanbuilds.tech/proxy*", zone_name = "chetanbuilds.tech" },
+#   { pattern = "www.movies.chetanbuilds.tech/resolve*", zone_name = "chetanbuilds.tech" },
+# ]
 
 [vars]
-MIYAMI_ORIGINS = "https://miyami-movies.k41946688.workers.dev,https://miyamimovies.vercel.app,http://localhost:3000,http://localhost:3001"
+MIYAMI_ORIGINS = "https://movies.chetanbuilds.tech,https://www.movies.chetanbuilds.tech,https://miyami-movies.k41946688.workers.dev,https://miyamimovies.vercel.app,http://localhost:3000,http://localhost:3001"
